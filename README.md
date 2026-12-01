@@ -139,4 +139,5 @@ Disclaimer :exclamation: I am not a medical specialist, and there might be mista
   * [Awesome Healthcare](https://github.com/kakoni/awesome-healthcare)
   * [Awesome Healthmetrics](https://github.com/leandromineti/awesome-healthmetrics)
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data)
+  * [Code Sentinel Data](https://huggingface.co/codesentineldata) - Synthetic clinical datasets in OMOP CDM with paired observed/ground-truth tables
   * [Awesome mental health](https://github.com/dreamingechoes/awesome-mental-health)
