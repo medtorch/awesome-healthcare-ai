@@ -130,6 +130,7 @@ Disclaimer :exclamation: I am not a medical specialist, and there might be mista
   * De-identification
      - [Customize Deep Learning-based De-Identification Systems Using Local Clinical Notes - A Study of Sample Size](https://www.medrxiv.org/content/10.1101/2020.08.09.20171231v1)
      - [deidentify](https://github.com/nedap/deidentify)
+     - [phiguard](https://github.com/tranhoangtu-it/phiguard) - Zero-dependency offline PHI de-identification, HIPAA Safe Harbor / HL7 FHIR R4 / HL7v2 guardrails, and MCP server.
   * Cryptography
 
 ### References 
