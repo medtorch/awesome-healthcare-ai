@@ -29,6 +29,9 @@
     - [Opal](https://github.com/openhealthcare/opal) - Opal is a full stack web framework that makes building digital tools for health care easy.
     - [google/fhir](https://github.com/google/fhir) - FhirProto is Google’s implementation of the FHIR Standard for Health Care data using Protocol Buffers.
 
+  * Analytics & Public Health
+    - [accesskit](https://github.com/sroycekim/accesskit) - Healthcare access and care-gap analysis toolkit in Python, with synthetic cohorts, public CDC PLACES/HRSA county reports, shortage scoring, and missed-care prediction with calibration and fairness evaluation.
+
   * Compliance
     - [Datica HIPAA Compliance Policies](https://github.com/catalyzeio/policies)
     
