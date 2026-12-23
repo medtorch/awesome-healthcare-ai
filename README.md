@@ -140,3 +140,4 @@ Disclaimer :exclamation: I am not a medical specialist, and there might be mista
   * [Awesome Healthmetrics](https://github.com/leandromineti/awesome-healthmetrics)
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data)
   * [Awesome mental health](https://github.com/dreamingechoes/awesome-mental-health)
+* [AppealIQ by Babels AI](https://www.babels.ai/medicolegal-studio) - Denial-appeal prediction trained on 548,197 independent medical review cases, with calibrated probabilities and reason codes.
